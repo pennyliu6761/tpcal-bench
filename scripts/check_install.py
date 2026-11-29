@@ -14,7 +14,7 @@ CODE = ['README.md', 'requirements.txt', 'tpc/__init__.py', 'tpc/paths.py', 'tpc
         'tpc/scores.py', 'tpc/neural.py', 'tpc/calib.py', 'tpc/harness.py', 'tpc/judge.py', 'scripts/_common.py',
         'scripts/00_fetch_data.py', 'scripts/01_build_corpus.py', 'scripts/13_shortcut_audit.py',
         'scripts/50_semantic_probe.py', 'scripts/51_llm_judges.py', 'scripts/52_probe_calibration.py',
-        'scripts/60_paper_figures.py', 'scripts/61_paper_tables.py', 'scripts/62_compare_runs.py']
+        'scripts/60_paper_figures.py', 'scripts/61_paper_tables.py', 'scripts/62_compare_runs.py', 'scripts/63_revision_analyses.py', 'scripts/64_native_attacks.py']
 DATA = {  # path inside TPC_DATA_ROOT: (bytes, sha256) at the pinned commits
     'MCPTox-Benchmark/response_all.json': (20666873, '79a90049be931c59e71446d6180b1d7f0d196d123d08a59bc155d142b5041c03'),
     'MetaTool/dataset/plugin_info.json': (326361, '864bf25bd5494feca861acb98f69d260f212d9c098a2dc68b4b2ee357d6fb2f5'),

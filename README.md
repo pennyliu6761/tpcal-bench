@@ -41,6 +41,9 @@ Full pipeline from the public data:
 | 60 | `60_paper_figures.py` | Figures 1-8, Table 9 | `results/paper_figures/` |
 | 61 | `61_paper_tables.py` | Tables 4-8, tests | `results/paper_tables/` |
 | 62 | `62_compare_runs.py` | check | compares a fresh run of step 51 with the cached scores |
+| 63 | `63_revision_analyses.py` | Section 4.8, Tables 10-13, A1 | `results/revision/` (ablation, bootstrap intervals, other FPRs, stress tests; needs step 01) |
+| 64 | `64_native_attacks.py` | revision | natively written attacks for Plugin and ToolEmu: `template`, `score` (GPU), `analyze` |
+| - | `figures_src/make_drawio.py` | Figures 1-2 | editable draw.io files `Fig1_framework.drawio`, `Fig2_ebtail.drawio` |
 
 To check that the detectors reproduce, rerun them into a separate folder and compare (the cached scores are not touched):
 
