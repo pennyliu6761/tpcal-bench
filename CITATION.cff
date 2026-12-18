@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "tpcal-bench"
+abstract: "Code and cached detector scores for a cue-controlled tool-poisoning benchmark and the tail-aware empirical-Bayes few-shot calibration rule (EB-Tail)."
+authors:
+  - family-names: Liu
+    given-names: Chen-Hao
+    affiliation: "Department of Industrial Engineering and Management, National Quemoy University, Kinmen 892009, Taiwan"
+  - family-names: Fan
+    given-names: Chin-Yuan
+repository-code: "https://github.com/pennyliu6761/tpcal-bench"
+license: MIT
+type: software
+preferred-citation:
+  type: article
+  title: "Small LLM Judges Detect Unseen Tool-Poisoning Attacks but Miscalibrate Across Tool Ecosystems: A Cue-Controlled Benchmark and Tail-Aware Few-Shot Calibration"
+  authors:
+    - family-names: Liu
+      given-names: Chen-Hao
+    - family-names: Fan
+      given-names: Chin-Yuan
+  journal: "Applied Sciences"
+  year: 2026
+  volume: 16
+  issue: 24
+  article-number: 12154
+  doi: "10.3390/app162412154"
