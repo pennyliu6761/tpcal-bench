@@ -1,7 +1,7 @@
 # tpcal-bench
 
 Code for the manuscript *Small LLM Judges Detect Unseen Tool-Poisoning Attacks but Miscalibrate Across Tool
-Ecosystems: A Cue-Controlled Benchmark and Tail-Aware Few-Shot Calibration* (Appl. Sci. 2026, 16(24), 12154;https://doi.org/10.3390/app162412154).
+Ecosystems: A Cue-Controlled Benchmark and Tail-Aware Few-Shot Calibration* (Appl. Sci. 2026, 16(24), 12154; https://doi.org/10.3390/app162412154).
 
 The repository contains the code and the cached detector scores. It does not contain the source datasets; they are
 downloaded from their original repositories at pinned commits (step 00).
