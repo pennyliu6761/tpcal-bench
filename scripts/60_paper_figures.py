@@ -1,4 +1,4 @@
-"""Draw all figures of the Applied Sciences manuscript (Figures 1-8) and the
+"""Draw all figures of the paper (Appl. Sci. 2026, 16, 12154) (Figures 1-8) and the
 robustness (contaminated-shot) results used in Table 9 and Figure 8.
 
 Inputs (searched recursively under --results, default: results/):
@@ -105,8 +105,8 @@ def fig_framework(out):
 def fig_method(out):
     fig, ax = plt.subplots(figsize=(7.4, 2.3))
     ax.set_xlim(0, 16.4); ax.set_ylim(0, 3.7); ax.axis('off')
-    box(ax, 0.1, 1.95, 5.0, 1.65, 'Source ecosystems', 'average benign center and spread;\ntail threshold', '#e3eefb')
-    box(ax, 0.1, 0.1, 5.0, 1.65, 'Target ecosystem', 'k benign descriptions:\ntheir center and spread', '#dcf3ea')
+    box(ax, 0.1, 1.95, 5.0, 1.65, 'Source ecosystems', 'average benign centre and spread;\ntail threshold', '#e3eefb')
+    box(ax, 0.1, 0.1, 5.0, 1.65, 'Target ecosystem', 'k benign descriptions:\ntheir centre and spread', '#dcf3ea')
     box(ax, 5.9, 0.6, 5.0, 2.5, 'Combine', 'weight w on the target;\nw grows with k and with\nhow much ecosystems differ', '#fcecc8')
     box(ax, 11.7, 0.6, 4.6, 2.5, 'Decide', 'standardize the score;\nflag it if it exceeds\nthe tail threshold', '#f3f2ee')
     arrow(ax, 5.15, 2.75, 5.85, 2.3); arrow(ax, 5.15, 0.95, 5.85, 1.4); arrow(ax, 10.95, 1.85, 11.65, 1.85)

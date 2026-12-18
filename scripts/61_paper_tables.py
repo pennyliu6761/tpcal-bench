@@ -1,4 +1,4 @@
-"""Numbers behind Tables 4-8 and the statistical tests of the Applied Sciences manuscript.
+"""Numbers behind Tables 4-8 and the statistical tests of the paper (Appl. Sci. 2026, 16, 12154).
 Table 9 (contaminated shots) is written by 60_paper_figures.py (contam_summary.csv).
 
 Inputs (default folder: work/results/probe):
